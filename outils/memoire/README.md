@@ -22,6 +22,8 @@ aucune tâche GitHub ne s'en sert.
   et relus mot à mot contre les images ; un fichier par page du mémoire, une ligne par
   paragraphe, « o » en tête d'une réponse à cocher. Sur la page web, le texte vient
   d'abord, les images d'origine se déplient dessous.
+  L'adresse de courriel du mémoire y est retirée, à la demande de Karl (texte et images ;
+  relancer `pages.py` la ferait revenir dans les images, à masquer de nouveau).
 
 ## La règle : le texte du mémoire, tel quel
 
