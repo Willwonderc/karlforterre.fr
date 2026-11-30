@@ -1,0 +1,20 @@
+11/ Est-ce que la relation à votre ouvrage change-t-elle après votre visite?
+Oui, elle a été bonifiée.
+Oui, elle a été ternie.
+Non, elle n’a pas été altérée.
+12/ Est-ce que la visite d’un site d’auteur a déjà modifié votre comportement d’achat de livres ?
+Elle a déjà motivé mon achat.
+Elle a plutôt dissuadé mon achat.
+Elle n’a pas influencé selon moi mon comportement.
+13/ Sortez-vous plus informé sur l’auteur et/ou son œuvre après votre visite et si oui à quel sujet ?
+...
+14/ Quelles fonctionnalités estimez-vous importantes sur un site d’auteur ?
+Une fonctionnalité désigne une ”action particulière qui amène une possibilité supplémentaire.” d’après le dictionnaire informatique Xyoos. La présence d’une galerie photo, une fiche de contact ou un espace de blog sont par exemple des fonctionnalités.
+...
+15/ Un site d’auteur a d’après vous principalement une visée ?
+Cochez une seule case.
+Promotionnelle de l’auteur et de son œuvre
+Artistique (partage de nouveaux textes, croquis
+Paratextuelle (biographie, journal de l’écrivain, etc.)
+Communautaire (à la recherche d’interaction avec les visiteurs)
+Autre, préciser ...

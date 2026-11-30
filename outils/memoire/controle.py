@@ -76,9 +76,11 @@ def controler(pages):
         for n, texte in lecteur.notes.items():
             par_page.setdefault(structure.PAGES_DES_NOTES[n], []).append(f" {n} {texte}")
     ecarts = 0
+    transcrites = {n for page in pages if page["adresse"] in plan.TRANSCRITES
+                   for n in range(page["debut"], page["fin"] + 1)}
     for numero in range(structure.PREMIERE, structure.DERNIERE + 1):
-        if numero in structure.SOMMAIRE:
-            continue
+        if numero in structure.SOMMAIRE or numero in transcrites:
+            continue                                    # images de texte : rien à comparer
         brut = subprocess.run(["pdftotext", "-f", str(numero), "-l", str(numero), str(lecture.PDF), "-"],
                               capture_output=True, text=True).stdout
         brut = re.sub(r"\[?↩\]?\s*(\(about:blank#fnref\d+\))?", " ", brut)

@@ -40,8 +40,18 @@ ANNEXES = [
      "Site d’auteur réalisé et analyses"),
 ]
 TITRE_ANNEXES_GROUPEES = "Annexes 9 à 15"
-# Pages faites d'images seules : hors des moteurs de recherche et du plan du site.
-SANS_TEXTE = {"annexe-guide-d-entretien", "annexe-questionnaire", "annexe-site-realise-et-analyses"}
+# Page faite d'images seules, sans texte à lire.
+SANS_TEXTE = {"annexe-site-realise-et-analyses"}
+# Annexes qui sont des images de texte dans le PDF : leur texte a été transcrit à part, une
+# page du mémoire par fichier (transcriptions/p128.txt…). Une ligne par paragraphe ; une
+# ligne qui commence par « o » suivi d'une espace est une réponse à cocher.
+TRANSCRITES = {"annexe-guide-d-entretien", "annexe-questionnaire"}
+# Pages tenues hors des moteurs de recherche (noindex) et du plan du site : les images
+# seules, et les six entretiens, où parlent des personnes nommées (choix de Karl Forterre,
+# 30 novembre 2026). Elles restent ouvertes à la lecture, depuis le sommaire.
+HORS_MOTEURS = SANS_TEXTE | {"entretien-yves-aubard", "entretien-romain-naudin", "entretien-emmanuelle-pireyre",
+                             "entretien-jean-charles-massera", "entretien-joachim-sene",
+                             "entretien-guillaume-teisseire"}
 
 LOCUTEURS = (r"(Karl(?: Forterr+e)?|Yves Aubard|Romain Naudin|Emmanuelle Pireyre(?:e Pireyre)?|"
              r"Jean-Charles Massera|Joachim Séné|Guillaume Teisseire)")

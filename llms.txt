@@ -48,12 +48,8 @@ Le texte du mémoire, tel qu'il a été soutenu, une page par chapitre, en fran�
 - [Conclusion](https://karlforterre.fr/memoire/conclusion/): page 118 du mémoire
 - [Bibliographie](https://karlforterre.fr/memoire/bibliographie/): pages 119 à 120 du mémoire
 - [Sitographie](https://karlforterre.fr/memoire/sitographie/): pages 121 à 127 du mémoire
-- [Entretien de Yves Aubard](https://karlforterre.fr/memoire/entretien-yves-aubard/): pages 130 à 141 du mémoire, transcription en annexe
-- [Entretien de Romain Naudin](https://karlforterre.fr/memoire/entretien-romain-naudin/): pages 142 à 150 du mémoire, transcription en annexe
-- [Entretien avec Emmanuelle Pireyre](https://karlforterre.fr/memoire/entretien-emmanuelle-pireyre/): pages 151 à 162 du mémoire, transcription en annexe
-- [Entretien avec Jean-Charles Massera](https://karlforterre.fr/memoire/entretien-jean-charles-massera/): pages 163 à 177 du mémoire, transcription en annexe
-- [Entretien avec Joachim Séné](https://karlforterre.fr/memoire/entretien-joachim-sene/): pages 178 à 190 du mémoire, transcription en annexe
-- [Entretien avec Guillaume Teisseire](https://karlforterre.fr/memoire/entretien-guillaume-teisseire/): pages 191 à 209 du mémoire, transcription en annexe
+- [Le guide d'entretien](https://karlforterre.fr/memoire/annexe-guide-d-entretien/): pages 128 à 129 du mémoire, annexe
+- [Questionnaire de l'enquête](https://karlforterre.fr/memoire/annexe-questionnaire/): pages 210 à 213 du mémoire, annexe
 
 ## Photographie
 

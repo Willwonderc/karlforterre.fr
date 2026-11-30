@@ -291,6 +291,7 @@ def page_html(doc, page, precedente, suivante, notes, renvois):
     entretien = page["adresse"].startswith("entretien-")
     premier_texte = ""
     report = []                                         # numéro de page d'un paragraphe vide
+    fac_similes = []                                    # images des annexes transcrites
     for bloc in page["blocs"]:
         # Le titre de la page porte déjà le repère de sa première page (id="p-…").
         bloc = {**bloc, "jetons": report + [j for j in bloc.get("jetons", []) if j != ("page", page["debut"])]}
@@ -304,6 +305,16 @@ def page_html(doc, page, precedente, suivante, notes, renvois):
             if largeur > 1000:
                 image = f'<a href="{adresse}" title="Ouvrir l’image en grand">{image}</a>'
             classe = ' class="large"' if largeur > 1000 else ""
+            if page["adresse"] in plan.TRANSCRITES:     # image de texte : sa transcription la précède
+                fac_similes.append(f"            <figure{classe}>{image}</figure>")
+                for i, ligne in enumerate(transcription(bloc["page"])):
+                    case = ligne.startswith("o ")
+                    suite = nettoyer(elements((bloc["jetons"] if i == 0 else []) + [("", ligne[2:] if case else ligne)]))
+                    premier_texte = premier_texte or (texte_brut(suite) if len(ligne) > 80 else "")
+                    classe_ligne = ' class="case"' if case else ' class="blanc"' if not re.search(r"\w", ligne) else ""
+                    # L'arobase d'une adresse de courriel est écrite en code, contre les robots.
+                    lignes.append(f"        <p{classe_ligne}>{en_html(suite).replace('@', '&#64;')}</p>")
+                continue
             lignes.append(f"        <figure{classe}>{folio}{image}</figure>")
             continue
         if bloc["t"] == "h2":
@@ -340,6 +351,10 @@ def page_html(doc, page, precedente, suivante, notes, renvois):
             premier_texte = texte_brut(suite)
         lignes.append(f"        <p{attributs}>{en_html(suite, liens=bool(bloc.get('reference')))}</p>")
 
+    if fac_similes:
+        lignes.append('\n        <p class="note">Dans le mémoire, ces pages sont des images ; le texte ci-dessus en est la transcription.</p>\n'
+                      '        <details class="fac-simile">\n            <summary>Voir les pages du mémoire, en image</summary>\n'
+                      + "\n".join(fac_similes) + "\n        </details>")
     bloc_notes = ""
     if appels:
         items = []
@@ -387,12 +402,18 @@ def page_html(doc, page, precedente, suivante, notes, renvois):
         titre_onglet=html.escape(f"{page['nom']} — mémoire de Karl Forterre sur la médiation auctoriale", quote=False),
         titre_partage=html.escape(f"{page['nom']} — {TITRE_MEMOIRE}", quote=True),
         description=html.escape(description, quote=True),
-        robots='    <meta name="robots" content="noindex, follow">\n' if page["adresse"] in plan.SANS_TEXTE else "",
+        robots='    <meta name="robots" content="noindex, follow">\n' if page["adresse"] in plan.HORS_MOTEURS else "",
         adresse=adresse, site=SITE, surtitre=page["surtitre"], debut=page["debut"],
         titre=html.escape(titre, quote=False), reperes=reperes,
         donnees="\n".join("    " + l for l in json.dumps(donnees, ensure_ascii=False, indent=4).splitlines()),
         corps="\n".join(lignes), notes=bloc_notes, suite="\n".join(suite_nav),
         titre_memoire=TITRE_MEMOIRE, pdf=PDF_WEB)
+
+
+def transcription(numero):
+    """Lignes de la transcription d'une page du mémoire qui n'est qu'une image de texte."""
+    fichier = Path(__file__).resolve().parent / "transcriptions" / f"p{numero}.txt"
+    return [ligne.strip() for ligne in fichier.read_text(encoding="utf-8").splitlines() if ligne.strip()]
 
 
 def propre_titre(texte):

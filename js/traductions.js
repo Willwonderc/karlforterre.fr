@@ -309,7 +309,6 @@ window.TRADUCTIONS = {
     "Université de Poitiers": { en: "University of Poitiers", zh: "普瓦捷大学" },
     "Année": { en: "Year", zh: "年份" },
     "Juin 2023": { en: "June 2023", zh: "2023年6月" },
-    "Consulter le mémoire": { en: "Read the thesis (in French)", zh: "阅读论文（法语）" },
     "Présentation du mémoire et texte intégral en ligne": { en: "The thesis: presentation and full text online", zh: "论文介绍与在线全文" },
 
     // Page du mémoire (memoire/index.html)
