@@ -1,0 +1,78 @@
+/* Pages du texte intégral du mémoire (memoire/<chapitre>/index.html).
+   Mêmes polices et mêmes couleurs que la page memoire/index.html. */
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 500; font-display: swap; src: url('/fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/cormorant-garamond-latin-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 400; font-display: swap; src: url('/fonts/inter-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 600; font-display: swap; src: url('/fonts/inter-latin-600-normal.woff2') format('woff2'); }
+:root { --primaire: #1a1a2e; --accent: #c9a962; --texte: #2d2d2d; --doux: #5f5f5f; --fond: #fafafa; --trait: #e4e0d6; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; background: var(--fond); color: var(--texte); font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.75; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: var(--primaire); padding: 1rem 1.5rem; }
+header > a:first-child { display: inline-flex; align-items: center; gap: .75rem; color: #fff; text-decoration: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.4rem; }
+header img { height: 40px; width: auto; filter: brightness(0) invert(1); }
+.vers-memoire { padding: .35rem .9rem; border: 1px solid rgba(255, 255, 255, .5); border-radius: 999px; color: #fff; text-decoration: none; font-size: .85rem; white-space: nowrap; }
+.vers-memoire:hover, .vers-memoire:focus-visible { background: rgba(255, 255, 255, .12); }
+main { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+.surtitre { margin: 0 0 .75rem; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; }
+.surtitre a { color: #8a7340; text-decoration: none; }
+.surtitre a:hover, .surtitre a:focus-visible { text-decoration: underline; }
+h1 { margin: 0 0 .75rem; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; color: var(--primaire); text-wrap: balance; }
+.reperes { margin: 0 0 2.25rem; font-size: .9rem; color: var(--doux); }
+h2 { position: relative; margin: 2.75rem 0 .9rem; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 1.65rem; line-height: 1.2; color: var(--primaire); text-wrap: balance; }
+h2::before { content: ''; display: block; width: 40px; height: 2px; margin-bottom: .75rem; background: var(--accent); }
+p { position: relative; margin: 0 0 1.1rem; }
+a { color: var(--primaire); text-underline-offset: 3px; }
+strong { font-weight: 600; color: var(--primaire); }
+
+/* Numéro de la page du mémoire, à l'endroit où elle commence : « p. 12 ». Il est écrit
+   par la feuille de style et n'entre donc ni dans le texte copié ni dans celui que lisent
+   les moteurs de recherche. */
+.folio { display: inline-block; margin: 0 .4em 0 .1em; padding: 0 .4em; border: 1px solid var(--trait); border-radius: 4px; background: #fff; font-family: 'Inter', sans-serif; font-size: .68rem; font-weight: 400; font-style: normal; line-height: 1.5; letter-spacing: 0; color: var(--doux); vertical-align: .15em; white-space: nowrap; user-select: none; -webkit-user-select: none; }
+.folio::before { content: 'p. ' attr(data-page); }
+:target.folio { border-color: var(--accent); color: var(--primaire); }
+
+.appel { font-size: .7em; line-height: 0; }
+.appel a { padding: 0 .1em; font-weight: 600; text-decoration: none; color: #8a7340; }
+.appel a:hover, .appel a:focus-visible { text-decoration: underline; }
+
+figure { margin: 2rem 0; text-align: center; }
+figure img { max-width: min(100%, 460px); height: auto; border: 1px solid var(--trait); border-radius: 6px; background: #fff; }
+figure.large img { max-width: 100%; }
+figure .folio { display: block; width: max-content; margin: 0 auto .5rem; }
+
+.reference { padding-left: 1.5rem; text-indent: -1.5rem; }
+.reference, .notes li { overflow-wrap: anywhere; }
+.notes { margin-top: 3.5rem; font-size: .88rem; line-height: 1.6; color: var(--doux); }
+.notes h2 { font-size: 1.35rem; }
+.notes ol { margin: 0; padding-left: 2.2rem; }
+.notes li + li { margin-top: .5rem; }
+.notes li:target { color: var(--texte); }
+.notes .retour { text-decoration: none; padding: 0 .25em; }
+
+.suite { display: grid; grid-template-columns: 1fr auto 1fr; gap: .75rem; margin: 3.5rem 0 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--trait); }
+.suite a { display: block; padding: .8rem 1rem; border: 1px solid var(--trait); border-radius: 12px; background: #fff; color: var(--primaire); text-decoration: none; font-size: .95rem; line-height: 1.35; }
+.suite a:hover, .suite a:focus-visible { border-color: var(--accent); }
+.suite span { display: block; margin-bottom: .15rem; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #8a7340; }
+.suite .precedent { grid-column: 1; }
+.suite .sommaire { grid-column: 2; text-align: center; }
+.suite .suivant { grid-column: 3; text-align: right; }
+.note { font-size: .88rem; color: var(--doux); }
+footer { padding: 2rem 1.5rem; text-align: center; font-size: .85rem; color: var(--doux); }
+
+@media (min-width: 960px) {
+    /* Écran large : le numéro de page passe dans la marge, comme dans un livre. */
+    p .folio, h2 .folio { position: absolute; left: -4.6rem; width: 3.6rem; margin: 0; padding: 0; border: 0; background: none; text-align: right; font-size: .72rem; line-height: 2.6; vertical-align: baseline; }
+    h2 .folio { top: 1.1rem; line-height: 2; }
+}
+@media (max-width: 600px) {
+    main { padding: 2.25rem 1.15rem 3rem; }
+    header > a:first-child span { display: none; }
+    .suite { grid-template-columns: 1fr; }
+    .suite .precedent, .suite .sommaire, .suite .suivant { grid-column: 1; text-align: left; }
+    .notes ol { padding-left: 1.8rem; }
+}
+@media print {
+    header, .suite, footer, .notes .retour { display: none; }
+    body { background: #fff; }
+}

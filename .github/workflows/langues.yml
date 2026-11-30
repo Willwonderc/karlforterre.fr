@@ -1,6 +1,6 @@
 # Pages en anglais (/en/) et en chinois (/zh/) du site.
 #
-# Après chaque modification d'index.html, de memoire/index.html, de mentions-legales/ ou de
+# Après chaque modification d'index.html, d'une page de memoire/, de mentions-legales/ ou de
 # js/traductions.js enregistrée sur main, outils/pages-langues.py réécrit les pages de en/
 # et zh/ et sitemap.xml (avec la date de dernière modification de chaque page), puis cette
 # tâche les enregistre sur main. GitHub Pages publie ensuite le site comme d'habitude, et
@@ -13,7 +13,7 @@ on:
     branches: [main]
     paths:
       - index.html
-      - memoire/index.html
+      - 'memoire/**'
       - mentions-legales/index.html
       - js/traductions.js
       - outils/pages-langues.py

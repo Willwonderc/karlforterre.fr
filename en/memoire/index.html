@@ -69,7 +69,124 @@
                     "contentUrl": "https://karlforterre.fr/livres/memoire-mediation-auctoriale-2023.pdf",
                     "encodingFormat": "application/pdf"
                 },
-                "image": "https://karlforterre.fr/livres/couverture-memoire.webp"
+                "image": "https://karlforterre.fr/livres/couverture-memoire.webp",
+                "hasPart": [
+                    {
+                        "@type": "Chapter",
+                        "name": "Remerciements et résumé",
+                        "url": "https://karlforterre.fr/memoire/remerciements/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Introduction",
+                        "url": "https://karlforterre.fr/memoire/introduction/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Définitions",
+                        "url": "https://karlforterre.fr/memoire/definitions/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Historique portant sur les sites d’auteurs et la médiation",
+                        "url": "https://karlforterre.fr/memoire/historique/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Médiations et visées",
+                        "url": "https://karlforterre.fr/memoire/mediations-et-visees/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Métaphores : auteur et sites d’auteurs",
+                        "url": "https://karlforterre.fr/memoire/metaphores/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Site d’auteur, politique et médiation",
+                        "url": "https://karlforterre.fr/memoire/politique-et-mediation/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Un auteur est-il davantage lu grâce à son site ?",
+                        "url": "https://karlforterre.fr/memoire/un-auteur-est-il-davantage-lu/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Qui visite un site d’auteur ?",
+                        "url": "https://karlforterre.fr/memoire/qui-visite-un-site-d-auteur/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Exploitation des entretiens",
+                        "url": "https://karlforterre.fr/memoire/exploitation-des-entretiens/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Grille d’analyse",
+                        "url": "https://karlforterre.fr/memoire/grille-d-analyse/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Exploitation des données",
+                        "url": "https://karlforterre.fr/memoire/exploitation-des-donnees/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Faire un site d’auteur, une approche ludique de la recherche",
+                        "url": "https://karlforterre.fr/memoire/faire-un-site-d-auteur/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Cheminement en tant que futur professionnel",
+                        "url": "https://karlforterre.fr/memoire/cheminement/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Conclusion",
+                        "url": "https://karlforterre.fr/memoire/conclusion/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Bibliographie",
+                        "url": "https://karlforterre.fr/memoire/bibliographie/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Sitographie",
+                        "url": "https://karlforterre.fr/memoire/sitographie/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Entretien de Yves Aubard",
+                        "url": "https://karlforterre.fr/memoire/entretien-yves-aubard/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Entretien de Romain Naudin",
+                        "url": "https://karlforterre.fr/memoire/entretien-romain-naudin/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Entretien avec Emmanuelle Pireyre",
+                        "url": "https://karlforterre.fr/memoire/entretien-emmanuelle-pireyre/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Entretien avec Jean-Charles Massera",
+                        "url": "https://karlforterre.fr/memoire/entretien-jean-charles-massera/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Entretien avec Joachim Séné",
+                        "url": "https://karlforterre.fr/memoire/entretien-joachim-sene/"
+                    },
+                    {
+                        "@type": "Chapter",
+                        "name": "Entretien avec Guillaume Teisseire",
+                        "url": "https://karlforterre.fr/memoire/entretien-guillaume-teisseire/"
+                    }
+                ]
             },
             {
                 "@type": "DefinedTerm",
@@ -125,11 +242,19 @@
         .fiche { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.25rem; margin: 1.75rem 0; padding: 1.25rem 1.5rem; background: #fff; border: 1px solid var(--trait); border-radius: 12px; }
         .fiche dt { font-weight: 600; color: var(--primaire); }
         .fiche dd { margin: 0; }
-        .bouton { display: inline-block; padding: .75rem 1.5rem; border-radius: 999px; background: var(--primaire); color: #fff; text-decoration: none; }
+        .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+        .bouton { display: inline-flex; align-items: center; gap: .6rem; padding: .75rem 1.5rem; border: 1px solid var(--primaire); border-radius: 999px; background: var(--primaire); color: #fff; text-decoration: none; }
+        .bouton svg { flex: none; width: 18px; height: 18px; }
         .bouton:hover, .bouton:focus-visible { background: #2e2e4d; }
+        .bouton-clair { background: none; color: var(--primaire); }
+        .bouton-clair:hover, .bouton-clair:focus-visible { background: #f1ede4; }
+        .sommaire ol { margin: .35rem 0 0; }
+        .sommaire a { text-decoration-color: var(--accent); }
+        html { scroll-padding-top: 1rem; }
         blockquote { margin: 1rem 0 .25rem; padding: .25rem 0 .25rem 1.25rem; border-left: 3px solid var(--accent); font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.3rem; line-height: 1.5; color: var(--primaire); }
         html[lang="zh-Hans"] blockquote { font-family: inherit; font-style: normal; font-size: 1.1rem; }
         .page { margin: 0 0 1.25rem 1.25rem; font-size: .85rem; color: var(--doux); }
+        .page a { color: inherit; }
         .citation { padding: 1rem 1.25rem; background: #fff; border: 1px solid var(--trait); border-radius: 12px; font-size: .95rem; }
         .note { font-size: .9rem; color: var(--doux); }
         footer { padding: 2rem 1.5rem; text-align: center; font-size: .85rem; color: var(--doux); }
@@ -178,22 +303,28 @@
             <dd>223 pages, in French</dd>
         </dl>
 
-        <p><a class="bouton" href="/livres/memoire-mediation-auctoriale-2023.pdf">Read the thesis (PDF, 223 pages, in French)</a></p>
+        <p class="actions">
+            <a class="bouton" href="/livres/memoire-mediation-auctoriale-2023.pdf" download="memoire-karl-forterre-mediation-auctoriale-2023.pdf">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
+                <span>Download the thesis (PDF, 6 MB, in French)</span>
+            </a>
+            <a class="bouton bouton-clair" href="#sommaire">Read the full text online (in French)</a>
+        </p>
 
         <h2>The research question</h2>
         <blockquote>“What is the influence of authorial mediation on the audience of an author’s website?”</blockquote>
-        <p class="page" data-sans-traduction>p. 9</p>
+        <p class="page" data-sans-traduction><a href="/memoire/introduction/#p-9" hreflang="fr">p. 9</a></p>
 
         <h2>Two definitions</h2>
         <h3 id="mediation-auctoriale">Authorial mediation</h3>
         <blockquote>“Authorial mediation is a process by which the author connects the public with their work. Its various channels include bookshop events, social media, television appearances and a presence on an author’s website. Through authorial mediation, the author seeks to give the public easier access to their work. This mediation draws on the author’s ethos, so that they can position themselves within the field of literature.”</blockquote>
-        <p class="page" data-sans-traduction>p. 13</p>
+        <p class="page" data-sans-traduction><a href="/memoire/definitions/#p-13" hreflang="fr">p. 13</a></p>
         <blockquote>“This mediation, characterised by the nature of its sender, rests on the author’s ethos, which Ruth Amossy also calls authorial ethos, and on the author’s posture, as defined by Jérôme Meizoz.”</blockquote>
-        <p class="page" data-sans-traduction>p. 12</p>
+        <p class="page" data-sans-traduction><a href="/memoire/definitions/#p-12" hreflang="fr">p. 12</a></p>
 
         <h3 id="site-d-auteur">The author’s website</h3>
         <blockquote>“After some research, it turns out that there is no commonly accepted definition of the term author’s website. In order to start from a basis that will structure what follows, I put forward this definition: an author’s website is a web page or, more broadly, a digital space about the author and their work, regardless of any other criterion.”</blockquote>
-        <p class="page" data-sans-traduction>p. 14</p>
+        <p class="page" data-sans-traduction><a href="/memoire/definitions/#p-14" hreflang="fr">p. 14</a></p>
 
         <h2>Method</h2>
         <ul>
@@ -205,34 +336,52 @@
 
         <h2>Some findings</h2>
         <blockquote>“The survey also showed that 74.5% of participants (76 of them) came away better informed about the author and/or their work after their visit.”</blockquote>
-        <p class="page" data-sans-traduction>p. 107</p>
+        <p class="page" data-sans-traduction><a href="/memoire/exploitation-des-donnees/#p-107" hreflang="fr">p. 107</a></p>
         <blockquote>“The visit influenced the image of the author in slightly more than a third of cases.”</blockquote>
-        <p class="page" data-sans-traduction>p. 104</p>
+        <p class="page" data-sans-traduction><a href="/memoire/exploitation-des-donnees/#p-104" hreflang="fr">p. 104</a></p>
         <blockquote>“We observe here that 28 of the 102 participants made a purchase prompted by a visit to an author’s website. A constant in the sample studied seems to indicate that a third of it is receptive to the mediation carried out by the author’s website.”</blockquote>
-        <p class="page" data-sans-traduction>p. 105</p>
+        <p class="page" data-sans-traduction><a href="/memoire/exploitation-des-donnees/#p-105" hreflang="fr">p. 105</a></p>
         <blockquote>“The promotion of the work therefore appears to take priority over that of the author.”</blockquote>
-        <p class="page" data-sans-traduction>p. 109</p>
+        <p class="page" data-sans-traduction><a href="/memoire/exploitation-des-donnees/#p-109" hreflang="fr">p. 109</a></p>
 
         <h2>Conclusion</h2>
         <blockquote>“This research shows that the author’s website holds a very special place in the mediation of the author and their book.”</blockquote>
         <blockquote>“Today the work is at the centre of the digital space that is the author’s website; visitors seek information about the book, but not only that. They also want to know more about its creator, to know the person and the work better and put them in context.”</blockquote>
-        <p class="page" data-sans-traduction>p. 118</p>
+        <p class="page" data-sans-traduction><a href="/memoire/conclusion/#p-118" hreflang="fr">p. 118</a></p>
 
-        <h2>Contents</h2>
-        <ol>
-            <li>Introduction</li>
-            <li>Definitions</li>
-            <li>A history of authors’ websites and of mediation</li>
-            <li>Mediations and aims</li>
-            <li>Metaphors: the author and authors’ websites</li>
-            <li>The author’s website, politics and mediation</li>
-            <li>Is an author read more thanks to their website?</li>
-            <li>Who visits an author’s website?</li>
-            <li>Analysis of the interviews</li>
-            <li>Analysis of the data</li>
-            <li>Making an author’s website: a playful approach to research</li>
-            <li>My path as a future professional</li>
-            <li>Conclusion, bibliography, web sources and appendices</li>
+        <h2 id="sommaire">Contents</h2>
+        <p>The full text of the thesis can be read online, chapter by chapter, in French.</p>
+        <ol class="sommaire">
+            <li><a href="/memoire/remerciements/" hreflang="fr">Acknowledgements and abstract</a></li>
+            <li><a href="/memoire/introduction/" hreflang="fr">Introduction</a></li>
+            <li><a href="/memoire/definitions/" hreflang="fr">Definitions</a></li>
+            <li><a href="/memoire/historique/" hreflang="fr">A history of authors’ websites and of mediation</a></li>
+            <li><a href="/memoire/mediations-et-visees/" hreflang="fr">Mediations and aims</a></li>
+            <li><a href="/memoire/metaphores/" hreflang="fr">Metaphors: the author and authors’ websites</a></li>
+            <li><a href="/memoire/politique-et-mediation/" hreflang="fr">The author’s website, politics and mediation</a></li>
+            <li><a href="/memoire/un-auteur-est-il-davantage-lu/" hreflang="fr">Is an author read more thanks to their website?</a></li>
+            <li><a href="/memoire/qui-visite-un-site-d-auteur/" hreflang="fr">Who visits an author’s website?</a></li>
+            <li><a href="/memoire/exploitation-des-entretiens/" hreflang="fr">Analysis of the interviews</a></li>
+            <li><a href="/memoire/grille-d-analyse/" hreflang="fr">Analysis grid</a></li>
+            <li><a href="/memoire/exploitation-des-donnees/" hreflang="fr">Analysis of the data</a></li>
+            <li><a href="/memoire/faire-un-site-d-auteur/" hreflang="fr">Making an author’s website: a playful approach to research</a></li>
+            <li><a href="/memoire/cheminement/" hreflang="fr">My path as a future professional</a></li>
+            <li><a href="/memoire/conclusion/" hreflang="fr">Conclusion</a></li>
+            <li><a href="/memoire/bibliographie/" hreflang="fr">Bibliography</a></li>
+            <li><a href="/memoire/sitographie/" hreflang="fr">Web sources</a></li>
+            <li>Appendices
+                <ol>
+                    <li><a href="/memoire/annexe-guide-d-entretien/" hreflang="fr">The interview guide</a></li>
+                    <li><a href="/memoire/entretien-yves-aubard/" hreflang="fr">Interview with Yves Aubard</a></li>
+                    <li><a href="/memoire/entretien-romain-naudin/" hreflang="fr">Interview with Romain Naudin</a></li>
+                    <li><a href="/memoire/entretien-emmanuelle-pireyre/" hreflang="fr">Interview with Emmanuelle Pireyre</a></li>
+                    <li><a href="/memoire/entretien-jean-charles-massera/" hreflang="fr">Interview with Jean-Charles Massera</a></li>
+                    <li><a href="/memoire/entretien-joachim-sene/" hreflang="fr">Interview with Joachim Séné</a></li>
+                    <li><a href="/memoire/entretien-guillaume-teisseire/" hreflang="fr">Interview with Guillaume Teisseire</a></li>
+                    <li><a href="/memoire/annexe-questionnaire/" hreflang="fr">The survey questionnaire</a></li>
+                    <li><a href="/memoire/annexe-site-realise-et-analyses/" hreflang="fr">The author’s website built for the thesis, and analyses</a></li>
+                </ol>
+            </li>
         </ol>
 
         <h2>Abstract in English, by the author</h2>

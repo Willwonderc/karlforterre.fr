@@ -84,6 +84,7 @@ Tout se fait sur GitHub : ouvrir le fichier, cliquer sur le crayon, modifier, pu
 | Couleurs, polices, mise en page | `styles.css` |
 | Mentions légales | `mentions-legales/index.html` |
 | Page du mémoire (définitions, méthode, résultats, référence à citer) | `memoire/index.html` : les citations sont reprises mot pour mot du PDF, avec leur page ; toute phrase ajoutée reçoit sa traduction dans `js/traductions.js`. Ses versions `en/memoire/` et `zh/memoire/` s'écrivent seules, comme celles de l'accueil |
+| Texte intégral du mémoire, chapitre par chapitre | `memoire/<chapitre>/index.html` (par exemple `memoire/definitions/index.html`) : le texte du PDF, mot pour mot, avec ses notes et ses figures (`memoire/figures/`). Une page se retouche à la main comme une autre ; leur mise en page commune est dans `memoire/texte.css`. Ces pages restent en français |
 | Présentation du site pour les assistants IA (ChatGPT, Claude…) | `llms.txt`, en texte simple : à tenir à jour quand un livre ou une page s'ajoute |
 | Traductions anglaise et chinoise | `js/traductions.js` : voir « Langues » plus bas |
 
@@ -196,7 +197,15 @@ Pour déposer un fichier : **Add file** → **Upload files**, dans le bon dossie
   (état du chantier et mode d'emploi dans son README).
 - `fonts/` : polices Cormorant Garamond et Inter, hébergées avec le site (licence
   SIL Open Font License), sans appel à Google.
-- `memoire/` : la page du mémoire, avec les balises lues par Google Scholar.
+- `memoire/` : la page du mémoire, avec les balises lues par Google Scholar, son bouton de
+  téléchargement et son sommaire ; puis le texte intégral, une page par chapitre et par
+  annexe (`memoire/introduction/`, `memoire/definitions/`…, `memoire/entretien-yves-aubard/`…),
+  leurs figures (`memoire/figures/`) et leur mise en page (`memoire/texte.css`). Les trois
+  annexes faites d'images seules (guide d'entretien, questionnaire, site réalisé) ne sont
+  pas proposées aux moteurs de recherche.
+- `outils/memoire/` : le programme de session qui a tiré ces pages du PDF, gardé pour
+  mémoire. Les pages sont enregistrées dans le dépôt : il n'y a rien à lancer. Mode
+  d'emploi et contrôle du texte dans son README.
 - `llms.txt` : présentation du site pour les assistants IA (format llmstxt.org). Le guide
   du référencement auprès des moteurs et des assistants IA (Bing, Wikidata, Wikimedia
   Commons, dépôt du mémoire) est dans le dépôt du site photo : `referencement/README.md`.

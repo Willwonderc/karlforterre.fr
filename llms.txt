@@ -13,7 +13,7 @@
 ## Pages
 
 - [Accueil](https://karlforterre.fr/): livres, extraits, graphisme, photographie, mémoire et contact
-- [Le mémoire](https://karlforterre.fr/memoire/): question posée, définitions, méthode, résultats, sommaire, résumé en anglais et référence à citer ; en anglais : https://karlforterre.fr/en/memoire/
+- [Le mémoire](https://karlforterre.fr/memoire/): question posée, définitions, méthode, résultats, sommaire du texte intégral en ligne, résumé en anglais et référence à citer ; en anglais : https://karlforterre.fr/en/memoire/
 - [Mentions légales](https://karlforterre.fr/mentions-legales/)
 
 ## Livres
@@ -24,8 +24,36 @@
 
 ## Mémoire
 
-- [Présentation du mémoire](https://karlforterre.fr/memoire/): les définitions et les résultats, cités mot pour mot avec leur page
+- [Présentation du mémoire](https://karlforterre.fr/memoire/): les définitions et les résultats, cités mot pour mot avec leur page, et le sommaire du texte intégral
 - [Texte intégral (PDF, 223 pages)](https://karlforterre.fr/livres/memoire-mediation-auctoriale-2023.pdf): en français, avec un résumé en anglais
+
+## Mémoire : texte intégral en ligne
+
+Le texte du mémoire, tel qu'il a été soutenu, une page par chapitre, en français, avec ses notes et les numéros de page du PDF.
+
+- [Remerciements et résumé](https://karlforterre.fr/memoire/remerciements/): pages 3 à 4 du mémoire
+- [Introduction](https://karlforterre.fr/memoire/introduction/): pages 8 à 11 du mémoire
+- [Définitions](https://karlforterre.fr/memoire/definitions/): pages 11 à 16 du mémoire
+- [Historique portant sur les sites d'auteurs et la médiation](https://karlforterre.fr/memoire/historique/): pages 17 à 21 du mémoire
+- [Médiations et visées](https://karlforterre.fr/memoire/mediations-et-visees/): pages 21 à 37 du mémoire
+- [Métaphores : auteur et sites d'auteurs](https://karlforterre.fr/memoire/metaphores/): pages 37 à 43 du mémoire
+- [Site d'auteur, politique et médiation](https://karlforterre.fr/memoire/politique-et-mediation/): pages 44 à 57 du mémoire
+- [Un auteur est-il davantage lu grâce à son site ?](https://karlforterre.fr/memoire/un-auteur-est-il-davantage-lu/): pages 57 à 63 du mémoire
+- [Qui visite un site d'auteur ?](https://karlforterre.fr/memoire/qui-visite-un-site-d-auteur/): pages 63 à 69 du mémoire
+- [Exploitation des entretiens](https://karlforterre.fr/memoire/exploitation-des-entretiens/): pages 69 à 99 du mémoire
+- [Grille d'analyse](https://karlforterre.fr/memoire/grille-d-analyse/): pages 99 à 101 du mémoire
+- [Exploitation des données](https://karlforterre.fr/memoire/exploitation-des-donnees/): pages 102 à 111 du mémoire
+- [Faire un site d'auteur, une approche ludique de la recherche](https://karlforterre.fr/memoire/faire-un-site-d-auteur/): pages 111 à 115 du mémoire
+- [Cheminement en tant que futur professionnel](https://karlforterre.fr/memoire/cheminement/): pages 115 à 117 du mémoire
+- [Conclusion](https://karlforterre.fr/memoire/conclusion/): page 118 du mémoire
+- [Bibliographie](https://karlforterre.fr/memoire/bibliographie/): pages 119 à 120 du mémoire
+- [Sitographie](https://karlforterre.fr/memoire/sitographie/): pages 121 à 127 du mémoire
+- [Entretien de Yves Aubard](https://karlforterre.fr/memoire/entretien-yves-aubard/): pages 130 à 141 du mémoire, transcription en annexe
+- [Entretien de Romain Naudin](https://karlforterre.fr/memoire/entretien-romain-naudin/): pages 142 à 150 du mémoire, transcription en annexe
+- [Entretien avec Emmanuelle Pireyre](https://karlforterre.fr/memoire/entretien-emmanuelle-pireyre/): pages 151 à 162 du mémoire, transcription en annexe
+- [Entretien avec Jean-Charles Massera](https://karlforterre.fr/memoire/entretien-jean-charles-massera/): pages 163 à 177 du mémoire, transcription en annexe
+- [Entretien avec Joachim Séné](https://karlforterre.fr/memoire/entretien-joachim-sene/): pages 178 à 190 du mémoire, transcription en annexe
+- [Entretien avec Guillaume Teisseire](https://karlforterre.fr/memoire/entretien-guillaume-teisseire/): pages 191 à 209 du mémoire, transcription en annexe
 
 ## Photographie
 
