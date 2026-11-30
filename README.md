@@ -200,9 +200,11 @@ Pour déposer un fichier : **Add file** → **Upload files**, dans le bon dossie
 - `memoire/` : la page du mémoire, avec les balises lues par Google Scholar, son bouton de
   téléchargement et son sommaire ; puis le texte intégral, une page par chapitre et par
   annexe (`memoire/introduction/`, `memoire/definitions/`…, `memoire/entretien-yves-aubard/`…),
-  leurs figures (`memoire/figures/`) et leur mise en page (`memoire/texte.css`). Les trois
-  annexes faites d'images seules (guide d'entretien, questionnaire, site réalisé) ne sont
-  pas proposées aux moteurs de recherche.
+  leurs figures (`memoire/figures/`) et leur mise en page (`memoire/texte.css`). Le guide
+  d'entretien et le questionnaire, qui sont des images dans le PDF, y sont transcrits en
+  texte. Sept pages restent hors des moteurs de recherche (`noindex`, absentes de
+  `sitemap.xml` et de `llms.txt`) tout en se lisant depuis le sommaire : les six entretiens,
+  où parlent des personnes nommées, et la page des annexes 9 à 15, faite d'images seules.
 - `outils/memoire/` : le programme de session qui a tiré ces pages du PDF, gardé pour
   mémoire. Les pages sont enregistrées dans le dépôt : il n'y a rien à lancer. Mode
   d'emploi et contrôle du texte dans son README.

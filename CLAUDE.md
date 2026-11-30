@@ -55,7 +55,10 @@ dans le dépôt Willwonderc/PexelsWillwonder.
   (`memoire/<chapitre>/index.html`, figures dans `memoire/figures/`, mise en page dans
   `memoire/texte.css`) : texte du PDF tel quel, fautes comprises, jamais réécrit ; pages
   tirées du PDF par `outils/memoire/` (programme de session, avec PyMuPDF), puis tenues à
-  la main ; les trois annexes d'images seules sont en `noindex`.
+  la main. Le guide d'entretien et le questionnaire, images dans le PDF, y sont transcrits
+  (`outils/memoire/transcriptions/`, relus contre les images). Sept pages sont en `noindex`,
+  hors de `sitemap.xml` et de `llms.txt`, à la demande de Karl : les six entretiens, où
+  parlent des personnes nommées, et les annexes 9 à 15, faites d'images seules.
   `en/memoire/` et `zh/memoire/` en sont tirées par `outils/pages-langues.py`, comme
   l'accueil (ne pas les modifier à la main). L'auteur a pour identifiant
   `https://karlforterre.fr/#auteur` dans les données structurées des deux sites.

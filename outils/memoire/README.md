@@ -17,6 +17,11 @@ aucune tâche GitHub ne s'en sert.
 - `pages.py` écrit les pages et dessine les figures (WebP).
 - `controle.py` compare le texte des pages à une seconde lecture du PDF, faite par un
   autre programme (`pdftotext`).
+- `transcriptions/` : le texte du guide d'entretien (p. 128 et 129) et du questionnaire
+  (p. 210 à 213), qui ne sont que des images dans le PDF. Transcrits le 30 novembre 2026
+  et relus mot à mot contre les images ; un fichier par page du mémoire, une ligne par
+  paragraphe, « o » en tête d'une réponse à cocher. Sur la page web, le texte vient
+  d'abord, les images d'origine se déplient dessous.
 
 ## La règle : le texte du mémoire, tel quel
 
@@ -38,6 +43,10 @@ nom de qui parle en gras dans les entretiens, le texte de remplacement des figur
 Le sommaire du PDF (p. 5 à 7) n'est pas repris : celui de `memoire/index.html` le remplace.
 Le titre « Annexe » (p. 128) devient le surtitre des pages d'annexe. Les annexes 9 à 15,
 des images seules, partagent une page.
+
+Les six entretiens et la page des annexes 9 à 15 portent `noindex` (liste `HORS_MOTEURS`
+de `plan.py`) : on les lit depuis le sommaire, mais elles ne sont proposées ni aux moteurs
+de recherche, ni dans `sitemap.xml`, ni dans `llms.txt`.
 
 ## Les relancer (rarement utile)
 
