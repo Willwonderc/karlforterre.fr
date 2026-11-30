@@ -50,7 +50,12 @@ dans le dépôt Willwonderc/PexelsWillwonder.
   publique dans le fichier `.txt` de la racine). Ne jamais lancer `indexnow.py` sans
   `--essai` en session : il contacte Bing.
 - Mémoire : la page `memoire/index.html` le présente pour les moteurs, Google Scholar et
-  les assistants IA ; ses citations viennent mot pour mot du PDF, avec leur page.
+  les assistants IA ; ses citations viennent mot pour mot du PDF, avec leur page. Le
+  texte intégral se lit en français, une page par chapitre et par annexe
+  (`memoire/<chapitre>/index.html`, figures dans `memoire/figures/`, mise en page dans
+  `memoire/texte.css`) : texte du PDF tel quel, fautes comprises, jamais réécrit ; pages
+  tirées du PDF par `outils/memoire/` (programme de session, avec PyMuPDF), puis tenues à
+  la main ; les trois annexes d'images seules sont en `noindex`.
   `en/memoire/` et `zh/memoire/` en sont tirées par `outils/pages-langues.py`, comme
   l'accueil (ne pas les modifier à la main). L'auteur a pour identifiant
   `https://karlforterre.fr/#auteur` dans les données structurées des deux sites.
