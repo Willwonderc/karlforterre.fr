@@ -22,6 +22,8 @@ h1 { margin: 0 0 .75rem; font-family: 'Cormorant Garamond', Georgia, serif; font
 h2 { position: relative; margin: 2.75rem 0 .9rem; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 1.65rem; line-height: 1.2; color: var(--primaire); text-wrap: balance; }
 h2::before { content: ''; display: block; width: 40px; height: 2px; margin-bottom: .75rem; background: var(--accent); }
 p { position: relative; margin: 0 0 1.1rem; }
+/* Corps du texte justifié, mots coupés selon la langue de la page */
+main > p:not(.surtitre):not(.reperes):not(.note):not(.reference):not(.case):not(.blanc) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 a { color: var(--primaire); text-underline-offset: 3px; }
 strong { font-weight: 600; color: var(--primaire); }
 
