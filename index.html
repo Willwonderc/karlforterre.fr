@@ -42,12 +42,12 @@
                 "name": "Karl Forterre",
                 "url": "https://karlforterre.fr/",
                 "image": "https://karlforterre.fr/images/auteur/portrait.webp",
-                "jobTitle": "Auteur",
+                "jobTitle": ["auteur", "graphiste", "photographe"],
                 "alumniOf": {
                     "@type": "CollegeOrUniversity",
                     "name": "Université de Poitiers"
                 },
-                "description": "Auteur de deux livres parus en 2023, Darshan et L'histoire du petit Théo, photographe et graphiste, Karl Forterre a consacré son mémoire de master à la médiation auctoriale des sites d'auteurs.",
+                "description": "Auteur de trois livres, dont Darshan et L'histoire du petit Théo, parus en 2023, photographe et graphiste, Karl Forterre a consacré son mémoire de master à la médiation auctoriale des sites d'auteurs.",
                 "knowsAbout": ["écriture", "édition", "graphisme", "photographie", "médiation auctoriale", "site d'auteur"],
                 "award": "Pexels Heroes",
                 "sameAs": [
@@ -56,7 +56,9 @@
                     "https://www.linkedin.com/in/karl-forterre-720b61220/",
                     "https://mastodon.social/@KarlForterre",
                     "https://bsky.app/profile/karlforterre.bsky.social",
-                    "https://www.xiaohongshu.com/user/profile/678629da000000000801aa88"
+                    "https://www.xiaohongshu.com/user/profile/678629da000000000801aa88",
+                    "https://www.instagram.com/karl_forterre/",
+                    "https://commons.wikimedia.org/wiki/User:Karl_Forterre"
                 ],
                 "subjectOf": [
                     {
@@ -170,19 +172,7 @@
             {
                 "@type": "Thesis",
                 "@id": "https://karlforterre.fr/memoire/#memoire",
-                "name": "L'influence de la médiation auctoriale du site d'auteur",
-                "author": {
-                    "@id": "https://karlforterre.fr/#auteur"
-                },
-                "datePublished": "2023-06",
-                "inLanguage": "fr-FR",
-                "inSupportOf": "Master 2 Livres et médiations",
-                "sourceOrganization": {
-                    "@type": "CollegeOrUniversity",
-                    "name": "Université de Poitiers"
-                },
-                "about": { "@id": "https://karlforterre.fr/memoire/#mediation-auctoriale" },
-                "url": "https://karlforterre.fr/memoire/"
+                "name": "L’influence de la médiation auctoriale du site d’auteur"
             }
         ]
     }
@@ -202,6 +192,8 @@
     <script data-goatcounter="https://karlforterre.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
+    <a class="evitement" href="#contenu">Aller au contenu</a>
+
     <!-- Custom Cursor -->
     <div class="cursor" id="cursor"></div>
     <div class="cursor-follower" id="cursor-follower"></div>
@@ -268,6 +260,7 @@
         </div>
     </nav>
 
+    <main id="contenu">
     <!-- Dynamic Header Container -->
     <div id="header-container">
         <!-- Header chargé dynamiquement par header-loader.js -->
@@ -917,7 +910,7 @@
                                     <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
                                 </svg>
                             </div>
-                            <h4>Sujet</h4>
+                            <h3>Sujet</h3>
                             <p>L’influence de la médiation auctoriale du site d’auteur</p>
                         </div>
                         <div class="memoir-detail">
@@ -927,7 +920,7 @@
                                     <path d="M6 12v5c3 3 9 3 12 0v-5"/>
                                 </svg>
                             </div>
-                            <h4>Institution</h4>
+                            <h3>Institution</h3>
                             <p>Université de Poitiers</p>
                         </div>
                         <div class="memoir-detail">
@@ -939,7 +932,7 @@
                                     <line x1="3" y1="10" x2="21" y2="10"/>
                                 </svg>
                             </div>
-                            <h4>Année</h4>
+                            <h3>Année</h3>
                             <p>Juin 2023</p>
                         </div>
                     </div>
@@ -1080,6 +1073,8 @@
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer class="footer">

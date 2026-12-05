@@ -198,9 +198,12 @@ class Page:
         if "application/ld+json" not in jeton[:jeton.index(">")]:
             return jeton
         jeton = re.sub(r'("inLanguage"\s*:\s*)"fr"', rf'\1"{LANGUES[self.langue]["html"]}"', jeton)
-        return re.sub(r'("jobTitle"\s*:\s*)"([^"]+)"',
-                      lambda m: m.group(1) + json.dumps(self.traduction(m.group(2)) or m.group(2), ensure_ascii=False),
-                      jeton)
+        def metiers(m):
+            valeurs = json.loads(m.group(2))
+            if isinstance(valeurs, str):
+                return m.group(1) + json.dumps(self.traduction(valeurs) or valeurs, ensure_ascii=False)
+            return m.group(1) + json.dumps([self.traduction(v) or v for v in valeurs], ensure_ascii=False)
+        return re.sub(r'("jobTitle"\s*:\s*)(\[[^\]]*\]|"[^"]+")', metiers, jeton)
 
     def traduire(self, source):
         morceaux, position = [], 0
