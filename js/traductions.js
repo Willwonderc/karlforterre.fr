@@ -9,6 +9,11 @@ window.TRADUCTIONS = {
     // Navigation et interface
     "Chargement...": { en: "Loading…", zh: "加载中…" },
     "KF’, retour en haut de page": { en: "KF’, back to top", zh: "KF’，返回页首" },
+    "Karl Forterre, accueil": { en: "Karl Forterre, home", zh: "Karl Forterre，首页" },
+    "auteur": { en: "author", zh: "作家" },
+    "graphiste": { en: "graphic designer", zh: "平面设计师" },
+    "photographe": { en: "photographer", zh: "摄影师" },
+    "Aller au contenu": { en: "Skip to content", zh: "跳到正文" },
     "Menu": { zh: "菜单" },
     "À propos": { en: "About", zh: "关于" },
     "Portfolio": { zh: "作品集" },

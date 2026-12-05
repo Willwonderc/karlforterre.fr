@@ -2054,7 +2054,7 @@ p:last-child {
     stroke: var(--color-accent);
 }
 
-.memoir-detail h4 {
+.memoir-detail h3 {
     font-family: var(--font-body);
     font-size: 0.75rem;
     font-weight: 600;
@@ -4144,7 +4144,7 @@ html {
     margin-top: var(--space-md);
     font-size: 0.9rem;
     letter-spacing: 0.02em;
-    color: var(--color-accent-dark);
+    color: #8b743e; /* or de --color-accent-dark, foncé pour un contraste de 4,5:1 sur blanc */
 }
 
 .site-photo-series {
@@ -4233,7 +4233,7 @@ html {
 
 .site-photo-pastilles a span {
     margin-left: 0.4em;
-    color: var(--color-text-muted);
+    color: #767676; /* gris de --color-text-muted, foncé pour un contraste de 4,5:1 sur blanc */
 }
 
 .site-photo-pastilles a:hover,
@@ -4451,4 +4451,21 @@ html[lang|="zh"] .rubrique-nom {
     .nav-link-cta {
         margin-top: var(--space-md);
     }
+}
+
+/* Lien d'évitement : invisible, il apparaît à la tabulation */
+.evitement {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+}
+
+.evitement:focus {
+    left: 1rem;
+    top: 0.5rem;
+    z-index: 10001;
+    padding: 0.6rem 1rem;
+    background: var(--color-primary);
+    color: #fff;
+    border-radius: 4px;
 }

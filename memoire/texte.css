@@ -15,7 +15,7 @@ header img { height: 40px; width: auto; filter: brightness(0) invert(1); }
 .vers-memoire:hover, .vers-memoire:focus-visible { background: rgba(255, 255, 255, .12); }
 main { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
 .surtitre { margin: 0 0 .75rem; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; }
-.surtitre a { color: #8a7340; text-decoration: none; }
+.surtitre a { color: #87713f; text-decoration: none; }
 .surtitre a:hover, .surtitre a:focus-visible { text-decoration: underline; }
 h1 { margin: 0 0 .75rem; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.1; color: var(--primaire); text-wrap: balance; }
 .reperes { margin: 0 0 2.25rem; font-size: .9rem; color: var(--doux); }
@@ -35,7 +35,7 @@ strong { font-weight: 600; color: var(--primaire); }
 :target.folio { border-color: var(--accent); color: var(--primaire); }
 
 .appel { font-size: .7em; line-height: 0; }
-.appel a { padding: 0 .1em; font-weight: 600; text-decoration: none; color: #8a7340; }
+.appel a { padding: 0 .1em; font-weight: 600; text-decoration: none; color: #87713f; }
 .appel a:hover, .appel a:focus-visible { text-decoration: underline; }
 
 figure { margin: 2rem 0; text-align: center; }
@@ -65,7 +65,7 @@ figure .folio { display: block; width: max-content; margin: 0 auto .5rem; }
 .suite { display: grid; grid-template-columns: 1fr auto 1fr; gap: .75rem; margin: 3.5rem 0 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--trait); }
 .suite a { display: block; padding: .8rem 1rem; border: 1px solid var(--trait); border-radius: 12px; background: #fff; color: var(--primaire); text-decoration: none; font-size: .95rem; line-height: 1.35; }
 .suite a:hover, .suite a:focus-visible { border-color: var(--accent); }
-.suite span { display: block; margin-bottom: .15rem; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #8a7340; }
+.suite span { display: block; margin-bottom: .15rem; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #87713f; }
 .suite .precedent { grid-column: 1; }
 .suite .sommaire { grid-column: 2; text-align: center; }
 .suite .suivant { grid-column: 3; text-align: right; }
