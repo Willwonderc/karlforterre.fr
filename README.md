@@ -99,7 +99,12 @@ nuit (dépôt Willwonderc/PexelsWillwonder).
   après le numéro de la photo, jusqu'au tiret long. « Voir la photo » ouvre sa page sur
   le site photo, et la légende mène à sa série ou à sa galerie.
 - **Séries et galeries** : les séries racontées (`vitrine/series.ini`), les galeries par
-  lieu (`vitrine/galeries.ini`) et les chiffres Pexels.
+  lieu (`vitrine/galeries.ini`) et les chiffres Pexels. `index.html` en garde aussi une
+  copie en HTML (cartes des séries, pastilles des lieux), écrite le 21 décembre 2026 : les
+  moteurs de recherche y lisent des liens vers chaque série et chaque lieu du site photo,
+  même sans exécuter le script, qui la remplace à chaque visite par l'aperçu du jour.
+  Quand une série ou une galerie par lieu apparaît ou change de nom, une session met cette
+  copie à jour d'après `apercu.json`, avec ses traductions dans `js/traductions.js`.
 
 Pour changer ces photos, on modifie donc la Sélection du site photo : les deux sites se
 mettent à jour ensemble. La liste `photosIntegrees` de `script.js` ne sert qu'en secours,

@@ -1164,7 +1164,10 @@ function initSitePhoto(apercu) {
     afficherChiffres();
     document.addEventListener('kf:langue', afficherChiffres);
 
+    // La page contient une copie en HTML des séries et des lieux, lisible sans script :
+    // l'aperçu du jour la remplace (s'il en donne).
     const series = document.getElementById('site-photo-series');
+    if (series && (apercu.series || []).length) series.textContent = '';
     (apercu.series || []).forEach(serie => {
         const carte = document.createElement('a');
         carte.className = 'serie-carte';
@@ -1195,6 +1198,7 @@ function initSitePhoto(apercu) {
 
     const lieux = (apercu.galeries || []).filter(galerie => galerie.type === 'lieu');
     const pastilles = document.getElementById('site-photo-pastilles');
+    if (pastilles && lieux.length) pastilles.textContent = '';
     lieux.forEach(galerie => {
         const lien = document.createElement('a');
         lien.href = galerie.page;
