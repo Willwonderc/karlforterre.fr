@@ -90,8 +90,9 @@ def lien_interne(adresse, langue):
 
 
 def lien_photos(adresse, langue):
-    """Page du site photo dans la langue voulue : /galeries/x/ → /en/galleries/x/."""
-    if not adresse.startswith(SITE_PHOTO):
+    """Page du site photo dans la langue voulue : /galeries/x/ → /en/galleries/x/. Le globe des
+    parutions (#monde) n'existe que sur la page française : son lien ne change pas."""
+    if not adresse.startswith(SITE_PHOTO) or "#monde" in adresse:
         return adresse
     chemin = "/" + adresse[len(SITE_PHOTO):]
     if re.match(r"/(en|zh)/", chemin):

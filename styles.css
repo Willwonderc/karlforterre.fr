@@ -4140,6 +4140,20 @@ html {
     }
 }
 
+.site-photo-reprises {
+    max-width: 600px;
+    margin: var(--space-md) auto 0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--color-text-light);
+}
+
+.site-photo-reprises a {
+    white-space: nowrap;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 .site-photo-chiffres {
     margin-top: var(--space-md);
     font-size: 0.9rem;

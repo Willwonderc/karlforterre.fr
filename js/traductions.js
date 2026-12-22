@@ -223,6 +223,8 @@ window.TRADUCTIONS = {
     "Séries et galeries": { en: "Series and galleries", zh: "系列与图集" },
     "Des centaines de photographies libres de droits, racontées en séries et rangées en galeries, à télécharger gratuitement sur Pexels.": { en: "Hundreds of royalty-free photographs, told in series and arranged in galleries, free to download on Pexels.", zh: "数百张免版税照片，以系列讲述、按图集分类，可在 Pexels 免费下载。" },
     "Pexels Heroes : une distinction qui me fait entrer dans le cercle des 1 500 contributeurs les plus vus de Pexels et salue une reconnaissance réitérée des photographies partagées.": { en: "Pexels Heroes: a distinction that places me among the 1,500 most-viewed contributors on Pexels and honours the repeated recognition of the photographs shared there.", zh: "Pexels Heroes：这项荣誉让我跻身 Pexels 浏览量最高的 1500 位贡献者之列，也是对所分享的摄影作品一再获得认可的肯定。" },
+    "Mes photos illustrent 49 articles de Wikipédia et ont paru 125 fois, dans 16 pays.": { en: "My photos illustrate 49 Wikipedia articles and have been published 125 times, in 16 countries.", zh: "我的照片为 49 篇维基百科条目配图，并在 16 个国家刊登过 125 次。" },
+    "Où voir mes photos": { en: "Where to see my photos", zh: "在哪里看到我的照片" },
     "Par lieu": { en: "By place", zh: "按地点" },
     "Toutes les galeries": { en: "All galleries", zh: "全部图集" },
     "Le site photo": { en: "The photo site", zh: "摄影网站" },
