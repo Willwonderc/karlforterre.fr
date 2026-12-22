@@ -73,8 +73,9 @@ const Langues = {
         'mentions-legales': 'legal-notice', 'confidentialite': 'privacy'
     },
 
+    // Le globe des parutions (#monde) n'existe que sur la page française : son lien ne change pas.
     lienPhotos(adresse) {
-        if (this.actuelle === 'fr' || !adresse.startsWith('https://photos.karlforterre.fr/')) return adresse;
+        if (this.actuelle === 'fr' || !adresse.startsWith('https://photos.karlforterre.fr/') || adresse.includes('#monde')) return adresse;
         const lien = new URL(adresse);
         if (/^\/(en|zh)\//.test(lien.pathname)) return adresse;
         lien.pathname = `/${this.actuelle}` + lien.pathname.replace(

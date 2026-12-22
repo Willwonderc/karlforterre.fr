@@ -15,6 +15,10 @@ dans le dépôt Willwonderc/PexelsWillwonder.
 - Tout doit rester simple à maintenir sans compétences de développement : aucune
   dépendance, aucun outil de construction à lancer soi-même, aucun service payant.
 - Chaque session travaille sur sa branche et propose une pull request vers `main`.
+- **Aucun changement visible du site sans images avant et après** (règle de Karl, 22 décembre
+  2026) : montrer à Karl une capture de la page actuelle et une de la page modifiée (téléphone,
+  et ordinateur si la mise en page change), attendre son accord, puis seulement écrire le
+  changement et ouvrir la pull request, qu'il valide encore.
 
 ## Règles
 

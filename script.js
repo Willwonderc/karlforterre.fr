@@ -1161,6 +1161,22 @@ function initSitePhoto(apercu) {
         chiffres.textContent = morceaux.filter(Boolean).join(' · ');
         chiffres.hidden = false;
     };
+
+    // « Mes photos illustrent 49 articles… » : la phrase est dans la page, avec sa traduction ;
+    // seuls ses nombres suivent l'aperçu, dans l'ordre de la phrase de chaque langue.
+    const reprises = document.getElementById('site-photo-reprises');
+    const afficherReprises = () => {
+        const [a, p, n] = [c.articles_wikipedia, c.parutions, c.pays_parutions];
+        if (!reprises || !a || !p || !n) return;
+        reprises.setAttribute('data-sans-traduction', '');
+        reprises.textContent = {
+            fr: `Mes photos illustrent ${a} articles de Wikipédia et ont paru ${p} fois, dans ${n} pays.`,
+            en: `My photos illustrate ${a} Wikipedia articles and have been published ${p} times, in ${n} countries.`,
+            zh: `我的照片为 ${a} 篇维基百科条目配图，并在 ${n} 个国家刊登过 ${p} 次。`
+        }[window.Langues ? window.Langues.actuelle : 'fr'];
+    };
+    afficherReprises();
+    document.addEventListener('kf:langue', afficherReprises);
     afficherChiffres();
     document.addEventListener('kf:langue', afficherChiffres);
 
